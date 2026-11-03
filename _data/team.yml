@@ -40,8 +40,8 @@
     firstname: Alexandre
     url: https://www.alexverine.com
     profilepic: verine.png
-    position: PSL AI Reseach Fellow
-    category: postdoc
+    category: alumni
+    info: Member of Technical Staff @ Microsoft AI
 
 -
     lastname: Mergny
@@ -285,7 +285,7 @@
   firstname: Laurent
   category: alumni
   url: https://scholar.google.com/citations?user=0kVh58wAAAAJ
-  info: Research Scientist @ H Company
+  info: Member of Technical Staff @ Microsoft AI
 
 -
   lastname: Bruna
