@@ -1,13 +1,4 @@
 -
-    lastname: Mallat
-    firstname: Stephane
-    url: https://www.di.ens.fr/stephane.mallat/
-    profilepic: mallat.png
-    position: Professor
-    info: "Collège de France"
-    category: feature
-
--
     lastname: Cappé
     firstname: Olivier
     url: https://www.di.ens.fr/olivier.cappe/
@@ -16,12 +7,21 @@
     info: CNRS
     category: feature
 
+-
+    lastname: Mallat
+    firstname: Stephane
+    url: https://www.di.ens.fr/stephane.mallat/
+    profilepic: mallat.png
+    position: Professor
+    info: "Collège de France"
+    category: feature
+
 -   
     lastname: Loureiro
     firstname: Bruno
     url: https://brloureiro.github.io/
     profilepic: loureiro.png
-    position: Researcher
+    position: Senior Researcher
     info: CNRS
     category: feature
 
@@ -34,14 +34,21 @@
     info: CNRS
     category: feature
 
+-
+    lastname: Schreuder
+    firstname: Nicolas
+    url: https://nicolasschreuder.github.io/
+    position: Researcher
+    info: CNRS
+    category: feature
 
 -
-    lastname: Vérine    
-    firstname: Alexandre
-    url: https://www.alexverine.com
-    profilepic: verine.png
-    category: alumni
-    info: Member of Technical Staff @ Microsoft AI
+    lastname: Ollivier
+    firstname: Yann
+    url: http://www.yann-ollivier.org/
+    position: Researcher
+    info: CNRS
+    category: feature
 
 -
     lastname: Mergny
@@ -52,13 +59,6 @@
     category: postdoc
 
 -   
-    lastname: Thurin
-    firstname: Gauthier
-    url: https://gauthierthurin.github.io/site/
-    category: postdoc
-    position: Postdoc
-
--   
     lastname: Aymé
     firstname: Alexis
     url: https://alexisayme.github.io/
@@ -66,15 +66,19 @@
     category: postdoc
     position: Postdoc
 
-
+- 
+    lastname: Issa
+    firstname: Victor
+    url: https://www.di.ens.fr/data/
+    position: Postdoc
+    category: postdoc
 
 -   
-    lastname: Schreuder
-    firstname: Nicolas
-    url: https://nicolasschreuder.github.io/
-    position: Researcher
-    info: CNRS
-    category: feature
+    lastname: Quentin
+    firstname: Hillebrand
+    url: https://quentin-hillebrand.com/
+    category: postdoc
+    position: Postdoc
 
 - 
     lastname: Wortsman
@@ -100,12 +104,6 @@
     position: PhD Student
     category: phd
 
-- 
-    lastname: Issa
-    firstname: Victor
-    url: https://www.di.ens.fr/data/
-    position: Postdoc
-    category: postdoc
 - 
     lastname: De Filippis
     firstname: Leonardo
@@ -177,13 +175,6 @@
     position: PhD Student
     category: phd
 
--
-    lastname: Rochette
-    firstname: Gaspar
-    url: https://www.linkedin.com/in/gsprochette/?originalSubdomain=fr
-    category: alumni
-    info: ML Research Engineer @ Pruna AI
-
 - 
     lastname: Viennet
     firstname: Akim
@@ -199,19 +190,32 @@
     info: MathAData
 
 - 
-    lastname: Guth
-    firstname: Romaric
-    url: https://www.romaricguth.com/fr
-    category: engineer
-    info: MathAData
-
-- 
     lastname: Quiles Maran
     firstname: Andrada
     url: https://www.di.ens.fr/data/
     category: engineer
     info: MathAData
 
+-   
+    lastname: Thurin
+    firstname: Gauthier
+    url: https://gauthierthurin.github.io/site/
+    category: alumni
+    info: Postdoc at Université de Bordeaux
+
+-
+    lastname: Vérine    
+    firstname: Alexandre
+    url: https://www.alexverine.com
+    category: alumni
+    info: Member of Technical Staff @ Microsoft AI
+
+-
+    lastname: Rochette
+    firstname: Gaspar
+    url: https://www.linkedin.com/in/gsprochette/?originalSubdomain=fr
+    category: alumni
+    info: ML Research Engineer @ Pruna AI
 
 -
     lastname: Guth
@@ -231,7 +235,6 @@
     lastname: Zarka
     firstname: John
     category: alumni
-    url: https://www.di.ens.fr/data/
 
 - 
     lastname: Brochard
