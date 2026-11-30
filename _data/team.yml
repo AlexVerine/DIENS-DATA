@@ -38,6 +38,7 @@
     lastname: Schreuder
     firstname: Nicolas
     url: https://nicolasschreuder.github.io/
+    profilepic: schreuder.png
     position: Researcher
     info: CNRS
     category: feature
@@ -46,6 +47,7 @@
     lastname: Ollivier
     firstname: Yann
     url: http://www.yann-ollivier.org/
+    profilepic: ollivier.png
     position: Researcher
     info: CNRS
     category: feature
@@ -80,6 +82,14 @@
     category: postdoc
     position: Postdoc
 
+-   
+    lastname: Pellegrino
+    firstname: Arthur
+    url: https://sites.google.com/view/arthur-pellegrino/
+    profilepic: pellgrino.png
+    category: postdoc
+    position: Postdoc
+    
 - 
     lastname: Wortsman
     firstname: Arie
